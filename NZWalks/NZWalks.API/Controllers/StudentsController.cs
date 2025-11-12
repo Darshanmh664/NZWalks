@@ -10,7 +10,7 @@ namespace NZWalks.API.Controllers
         [HttpGet]
         public IActionResult Students()
         {
-            string[] names = new string[] { "Darshan", "Harish", "Kaushik" };
+            string[] names = new string[] { "Darshan", "Harish", "Kaushik","Balu" };
             return Ok(names); 
         }
     }
